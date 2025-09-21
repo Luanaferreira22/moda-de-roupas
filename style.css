@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.cabecalho {
+  background-color: #4CAF50;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  font-weight: bold;
+}
+
+.cabecalho a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.titulo-pagina {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.produtos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.produto {
+  text-align: center;
+}
+
+.produto img {
+  width: 150px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.rodape {
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+}
+
+
+
+
